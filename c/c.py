@@ -2,7 +2,7 @@ import flet as ft
 import math
 
 def main(page: ft.Page):
-    page.title = "เครื่องคิดเลข (Windows Style)"
+    page.title = "เครื่องคิดเลข"
     page.window_width, page.window_height = 360, 630
     page.window_resizable = False
     page.bgcolor = "#f0f2f5"
@@ -130,3 +130,4 @@ def main(page: ft.Page):
     )
 
 ft.app(target=main)
+
